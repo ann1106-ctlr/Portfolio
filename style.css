@@ -1,0 +1,59 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:'Segoe UI',sans-serif;
+}
+
+body{
+  background:#0f172a;
+  color:#e5e7eb;
+}
+
+header{
+  padding:50px;
+  text-align:center;
+  background:#020617;
+}
+
+header h1{
+  font-size:42px;
+}
+
+header p{
+  margin-top:10px;
+  color:#94a3b8;
+}
+
+section{
+  padding:60px 10%;
+}
+
+h2{
+  color:#38bdf8;
+  margin-bottom:20px;
+}
+
+.card{
+  background:#020617;
+  padding:25px;
+  border-radius:15px;
+  margin:15px 0;
+  box-shadow:0 0 15px rgba(0,0,0,0.4);
+}
+
+.skills span{
+  display:inline-block;
+  background:#1e293b;
+  padding:8px 14px;
+  border-radius:20px;
+  margin:6px;
+  font-size:14px;
+}
+
+footer{
+  text-align:center;
+  padding:20px;
+  color:#94a3b8;
+  background:#020617;
+}
